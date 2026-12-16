@@ -1,0 +1,6 @@
+{
+  "name": "Keystone Identity",
+  "description": "User authentication and account security portal with email/password registration, login, password reset, Google Sign-In, and PostgreSQL persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
